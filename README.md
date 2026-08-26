@@ -1,6 +1,5 @@
-## Alejandro González | Full-Stack Developer | Product Manager | AI & Big Data Engineer | IT Teacher 🚀
+## Alejandro González | Programador | Docente técnico | Consultor tecnológico 🚀
 
-## ¡Hola! Bienvenido a mi espacio de desarrollo. 
 ---
 
 ### 🛠️ Stack Tecnológico Principal
