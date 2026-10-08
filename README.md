@@ -1,4 +1,4 @@
-## Alejandro González | Programador | Docente técnico | Consultor tecnológico 🚀
+## Alejandro González | AI & Big Data | Docente técnico 🚀
 
 ---
 
@@ -17,7 +17,7 @@
 *   **[LinkedIn Automator](https://github.com/Metalex84/linkedin_automator) (Python, Flask, Selenium):** Web-app de automatización y web-scraping para la optimización de procesos de networking. Diseñada bajo una arquitectura cliente-servidor robusta y gestión de automatización web.
 *   **[Android Bazar - e-Commerce](https://github.com/Metalex84/AndroidBazar) (Kotlin, Jetpack Compose, SQLite):** Aplicación móvil nativa donde aplico patrones de diseño avanzados, separación estricta de lógica de negocio (UI vs. Data Layer) y persistencia local eficiente.
 *   **[Minitalk & C Infrastructure](https://github.com/Metalex84/Minitalk) (C / Unix):** Desarrollo de bajo nivel realizado durante el Cursus de **42 - The Network**. Incluye la implementación de un protocolo de comunicación de baja latencia mediante señales UNIX, manipulación de memoria y librerías del sistema estándar (`libft`, `printf`).
-*   **[QR Generator](https://github.com/Metalex84/qr_generate) (Python, Flask):** Microservicio web para la generación y renderizado dinámico de datos estructurados en formatos visuales.
+*   **[QR Generator](https://github.com/Metalex84/qr_generate) (Python, Flask):** Microservicio web para la generación y renderizado dinámico de datos estructurados en formatos visuales. **[Pruébalo](https://qr-generate-omcy.onrender.com/)**
 *   **[Android Booklist App](https://github.com/Metalex84/AndroidBooklist) (Kotlin, Room, GSON):** Aplicación móvil con persistencia relacional local y serialización de datos estructurados para optimización de memoria.
 
 ---
