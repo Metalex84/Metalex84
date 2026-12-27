@@ -21,7 +21,7 @@
 ---
 
 ### 🎓 Formación Académica
-- **Grado en Ingeniería en Inteligencia Artificial (UNED) ** *(En curso)*
+- **Grado en Ingeniería en Inteligencia Artificial (UNED)** *(En curso)*
 - **[Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)](https://porfolio-rx-alex.vercel.app/data/cesur_academic_alex.pdf)** – CESUR
 - - **Especialidad IFCD105 - BIG DATA** - INKOR FORMACIÓN
 - **[CS50 - Introduction to Computer Science](https://courses.edx.org/certificates/bee730002f474fda92406d16c1fa14df)** – Harvard Online
