@@ -11,7 +11,7 @@
 
 ### 📂 Proyectos Destacados
 
-*   **[Gym Tracker](https://github.com/Metalex84/GymTracker) (Vue JS, CSS, PostgreSQL):** Aplicación web para llevar el control de tus entrenamientos en el gimnasio, sobre Supabase y Vercel. [Pruébalo](https://gym-tracker-rust-theta.vercel.app) 
+*   **[Gym Tracker](https://github.com/Metalex84/GymTracker) (JavaScript, CSS, PostgreSQL):** Aplicación web para llevar el control de tus entrenamientos en el gimnasio, sobre Supabase y Vercel. [Pruébalo](https://gym-tracker-rust-theta.vercel.app) 
 *   **[YouTube2MP3](https://github.com/Metalex84/YouTube2MP3) (Python, JavaScript):** Herramienta que extrae el audio en MP3 de vídeos de YouTube. La versión en CLI está [aquí](https://github.com/Metalex84/YouTube2MP3_CLI).
 *   **[Invitación de boda](https://github.com/Metalex84/jam_wedding) (TypeScript, CSS):** Invitación de boda en formato web. NOTA: la utilicé para mi propia boda y me ahorré las impresiones a cambio de unos cuantos _commit_ 😄. Otra versión [aquí](https://github.com/Metalex84/wedding-site).
 *   **[PhotoBooth](https://github.com/Metalex84/PhotoBooth_Keras_Teachable) (Python, Flask, Keras):** Divertido prototipo en formato Web-app que utiliza un modelo entrenado con Google Teachable Machine para crear un collage fotográfico con reconocimiento facial incorporado.
